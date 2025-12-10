@@ -1,0 +1,27 @@
+module.exports = {
+  MEDICATIONS: [
+    'Diovan',
+    'Lexapro',
+    'Metformin',
+    'Ozempic',
+    'Prozac',
+    'Seroquel',
+    'Tegretol',
+  ],
+  DOSAGES: [
+    '1mg',
+    '2mg',
+    '3mg',
+    '5mg',
+    '10mg',
+    '25mg',
+    '50mg',
+    '100mg',
+    '250mg',
+    '500mg',
+    '1000mg',
+  ],
+  APPOINTMENT_REPEAT_TYPES: ['none', 'weekly', 'monthly', 'yearly'],
+  PRESCRIPTION_SCHEDULES: ['none', 'weekly', 'monthly'],
+  ROLES: ['admin', 'patient'],
+};
